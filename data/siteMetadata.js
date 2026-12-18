@@ -7,7 +7,7 @@ const siteMetadata = {
   description:
     'Software Engineer building end-to-end with C#/.NET and React – from architecture and design to cloud-native delivery on Microsoft Azure. I bring together application development, cloud and identity architecture, DevOps and Microsoft 365 to build systems that last – for people and planet. Along the way, I explore Kubernetes, platform engineering, AI, security and green software through hands-on experiments and real-world projects.',
   language: 'en-us',
-  theme: 'light', // system, dark or light
+  theme: 'dark', // system, dark or light
   siteUrl: 'https://philippgalliker.com',
   siteRepo: 'https://github.com/timlrx/tailwind-nextjs-starter-blog',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
