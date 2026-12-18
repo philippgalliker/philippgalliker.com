@@ -5,7 +5,7 @@ const siteMetadata = {
   headerTitle: 'Philipp Galliker',
   footerTitle: 'Cloud-Native Software Engineering',
   description:
-    'Software Engineer building end-to-end with C#/.NET and React – from architecture and design to cloud-native delivery on Microsoft Azure. I bring together application development, cloud and identity architecture, DevOps and Microsoft 365 to build systems that last – for people and planet. Along the way, I explore Kubernetes, platform engineering, AI, security and green software through hands-on experiments and real-world projects.',
+    "I'm a software engineer building cloud-native systems end-to-end with C#/.NET, TypeScript and React on Microsoft Azure. My focus is identity and observability: knowing who calls what, with which permissions – and making it visible. Much of my work connects Microsoft 365 and AI with Azure backends. Systems that last – for people and planet.",
   language: 'en-us',
   theme: 'dark', // system, dark or light
   siteUrl: 'https://philippgalliker.com',
